@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.env
+*.log
+logs/*.json
+data/historical/*.csv
+data/cache/*
+reports/**/*.xlsx
+.DS_Store
+.vscode/
+.idea/
